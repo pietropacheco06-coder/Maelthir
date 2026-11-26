@@ -1,0 +1,15 @@
+{
+  "name": "maelthir-encyclopedia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/build.mjs && node tests/check.mjs && node tests/roulette.mjs && node tests/game.mjs && node tests/chapter3.mjs && node tests/game-audio.mjs && node tests/workshop.mjs && node tests/access.mjs && node tests/social.mjs && node tests/desert.mjs && node tests/removal.mjs && node tests/ambient.mjs && node tests/idem.mjs && node tests/idem-variants.mjs && node tests/idem-art.mjs && node tests/stalemate.mjs && node tests/laboratory.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/build.mjs && node --env-file-if-exists=.env scripts/serve.mjs",
+    "test:server": "node tests/node-host.mjs"
+  },
+  "engines": {
+    "node": ">=22.9"
+  }
+}
